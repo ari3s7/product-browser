@@ -17,7 +17,7 @@ model Product {
   uniqueId String @unique
   name String
   category String
-  price Decimal
+  price Decimal @db.Decimal(10, 2)
 
   createdAt DateTime
   updatedAt DateTime
